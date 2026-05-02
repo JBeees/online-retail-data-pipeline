@@ -1,0 +1,26 @@
+# dataset
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# environment
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# dashboard output
+dashboard/output/
+
+# os
+.DS_Store
+Thumbs.db
+
+# ide
+.vscode/
+.idea/
